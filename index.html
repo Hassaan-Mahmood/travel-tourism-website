@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SafarTrips — guided journeys across Pakistan, from Hunza and Skardu to Lahore and the Karachi coast.">
+  <title>SafarTrips — Travel Pakistan, Beautifully</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231e293b'/%3E%3Cpath d='M7 21 L14 10 L19 17 L22 13 L26 21 Z' fill='%23f97316'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Shared SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3-1.1-6.4L.4 9.4l6.5-.9z" fill="currentColor"/></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 22s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="11" r="2.8" fill="currentColor"/></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M16 5.2a3.5 3.5 0 0 1 0 5.9M18.5 15.4c1.7.7 2.7 2.2 3.1 4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="SafarTrips home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#f97316"/><path d="M6 22 L14 10 L19 17 L22 13 L27 22 Z" fill="#16202e"/><circle cx="23" cy="9" r="2.4" fill="#fff7ed"/></svg>
+        </span>
+        <span>Safar<em>Trips</em></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <a href="#packages" class="nav-link">Packages</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <button class="btn btn-ghost-light btn-small" type="button" data-auth-open="login">Login</button>
+          <button class="btn btn-orange btn-small" type="button" data-auth-open="register">Register</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-compass"/></svg> Guided journeys across Pakistan</p>
+          <h1>Travel far.<br>Feel <span class="accent">at home</span><br>everywhere.</h1>
+          <p class="hero-text">From the apricot valleys of Hunza to the old-city lanes of Lahore and the sea breeze of Karachi — small groups, local guides, honest prices, and trips planned down to the last chai stop.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-orange btn-large" href="#destinations">Explore destinations <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+            <a class="btn btn-outline-light btn-large" href="#packages">View packages</a>
+          </div>
+          <ul class="hero-points">
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Local expert guides</li>
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Small groups only</li>
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> No hidden charges</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 560 440" role="img" aria-label="Mountain route illustration">
+            <defs>
+              <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3b52"/><stop offset="1" stop-color="#16202e"/></linearGradient>
+              <linearGradient id="heroLake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient>
+            </defs>
+            <rect width="560" height="440" rx="28" fill="url(#heroSky)"/>
+            <circle cx="452" cy="82" r="38" fill="#fdba74"/><circle cx="452" cy="82" r="54" fill="#f97316" opacity=".22"/>
+            <circle cx="80" cy="70" r="2.5" fill="#e2e8f0"/><circle cx="150" cy="48" r="2" fill="#e2e8f0"/><circle cx="250" cy="76" r="2.5" fill="#e2e8f0"/><circle cx="340" cy="44" r="2" fill="#e2e8f0"/>
+            <path d="M-10 300 L130 130 L220 235 L310 105 L430 250 L500 170 L575 300 Z" fill="#334155"/>
+            <path d="M130 130 L164 172 L146 178 L130 162 L112 180 L98 168 Z" fill="#f8fafc"/>
+            <path d="M310 105 L348 150 L328 158 L310 140 L292 160 L276 146 Z" fill="#f8fafc"/>
+            <path d="M-10 330 L120 215 L235 315 L350 200 L470 315 L575 235 L575 440 L-10 440 Z" fill="#1e293b"/>
+            <path d="M0 368 Q140 338 280 366 T560 360 L560 440 L0 440 Z" fill="url(#heroLake)" opacity=".92"/>
+            <path d="M40 392 Q120 380 200 392 M300 404 Q390 392 500 404" stroke="#bae6fd" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+            <path d="M62 348 C150 300 190 330 258 272 C320 220 390 250 452 178" fill="none" stroke="#f97316" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+            <circle cx="62" cy="348" r="8" fill="#f97316" stroke="#fff" stroke-width="3"/>
+            <g transform="translate(452 146)"><path d="M0 34s-16-14-16-25a16 16 0 1 1 32 0C16 20 0 34 0 34z" fill="#f97316"/><circle cy="9" r="6.5" fill="#fff"/></g>
+            <g fill="#14532d"><path d="M86 338l13-34 13 34z"/><path d="M104 344l11-28 11 28z"/><path d="M462 330l13-34 13 34z"/></g>
+          </svg>
+          <div class="hero-badge badge-rating">
+            <strong>4.9</strong>
+            <span class="stars" aria-hidden="true"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg></span>
+            <small>2,400+ traveller reviews</small>
+          </div>
+          <div class="hero-badge badge-trip"><strong>Next departure</strong><small>Hunza Valley · Friday</small></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <form class="search-bar" id="searchForm" novalidate>
+          <div class="search-field">
+            <label for="searchDestination">Where to?</label>
+            <select id="searchDestination" required>
+              <option value="">Choose a destination</option>
+              <option>Hunza Valley</option>
+              <option>Skardu</option>
+              <option>Swat Valley</option>
+              <option>Naran &amp; Kaghan</option>
+              <option>Lahore</option>
+              <option>Karachi Coast</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="searchDate">Travel date</label>
+            <input type="date" id="searchDate" required>
+          </div>
+          <div class="search-field search-field-small">
+            <label for="searchTravellers">Travellers</label>
+            <select id="searchTravellers">
+              <option value="1">1 person</option>
+              <option value="2" selected>2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4 people</option>
+              <option value="5">5 people</option>
+              <option value="6">6+ people</option>
+            </select>
+          </div>
+          <button class="btn btn-black btn-large search-submit" type="submit">Search trips</button>
+          <p class="search-result" id="searchResult" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Popular destinations</p>
+          <h2>Places travellers <span class="accent">love most</span></h2>
+          <p>Hand-picked routes with comfortable stays, safe transport and guides who know every viewpoint, bazaar and breakfast spot along the way.</p>
+        </div>
+
+        <div class="cards-grid" id="destinationGrid">
+          <!-- Hunza -->
+          <article class="destination-card" data-destination="Hunza Valley">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#dbeafe"/><circle cx="332" cy="46" r="24" fill="#fdba74"/><path d="M0 190 L95 62 L160 145 L225 42 L320 155 L400 82 L400 240 L0 240Z" fill="#475569"/><path d="M225 42 L254 78 L238 84 L225 68 L210 86 L198 72Z" fill="#fff"/><path d="M95 62 L120 92 L105 97 L94 84 L82 98 L72 88Z" fill="#fff"/><path d="M0 205 Q110 178 210 202 T400 196 L400 240 L0 240Z" fill="#166534"/><path d="M118 240 C160 212 205 224 258 200" stroke="#38bdf8" stroke-width="13" fill="none" stroke-linecap="round"/><g fill="#f97316"><circle cx="58" cy="198" r="13"/><circle cx="86" cy="210" r="10"/><circle cx="330" cy="202" r="12"/><circle cx="356" cy="214" r="9"/></g><g fill="#78350f"><rect x="55" y="205" width="5" height="18"/><rect x="327" y="209" width="5" height="17"/></g></svg>
+              <span class="card-tag">Best seller</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Hunza Valley</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg></span> 4.9</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Gilgit-Baltistan, Pakistan</p>
+              <p>Rakaposhi views, Attabad Lake, Baltit Fort and apricot orchards in blossom — the classic northern journey.</p>
+              <div class="card-foot"><p class="price">PKR 68,500 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Hunza Valley">View trip</button></div>
+            </div>
+          </article>
+
+          <!-- Skardu -->
+          <article class="destination-card" data-destination="Skardu">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#ffedd5"/><circle cx="64" cy="48" r="25" fill="#fb923c"/><path d="M0 178 L105 58 L180 140 L262 48 L400 170 L400 240 L0 240Z" fill="#64748b"/><path d="M262 48 L292 84 L274 90 L261 72 L246 92 L234 78Z" fill="#fff"/><path d="M0 196 Q120 168 230 192 T400 186 L400 240 L0 240Z" fill="#0ea5e9"/><path d="M0 214 Q130 194 260 212 T400 208 L400 240 L0 240Z" fill="#0369a1"/><path d="M30 222 Q90 212 150 222 M240 228 Q310 218 372 228" stroke="#bae6fd" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M286 196 Q340 172 400 190 L400 214 Q338 204 286 214Z" fill="#fde68a"/><g fill="#14532d"><path d="M44 198l11-30 11 30z"/><path d="M66 202l9-24 9 24z"/></g></svg>
+              <span class="card-tag">Adventure</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Skardu</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg></span> 4.8</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Gilgit-Baltistan, Pakistan</p>
+              <p>Shangrila Lake, the cold desert, Deosai plains and a gateway to some of the highest peaks on Earth.</p>
+              <div class="card-foot"><p class="price">PKR 82,000 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Skardu">View trip</button></div>
+            </div>
+          </article>
+
+          <!-- Swat -->
+          <article class="destination-card" data-destination="Swat Valley">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#dcfce7"/><circle cx="338" cy="44" r="23" fill="#facc15"/><path d="M0 180 L90 78 L165 150 L245 66 L400 178 L400 240 L0 240Z" fill="#15803d"/><path d="M0 204 Q120 176 230 198 T400 192 L400 240 L0 240Z" fill="#166534"/><path d="M70 240 C130 204 190 222 250 188 C290 166 330 178 372 158" stroke="#38bdf8" stroke-width="14" fill="none" stroke-linecap="round"/><g fill="#14532d"><path d="M48 196l14-42 14 42z"/><path d="M82 204l11-34 11 34z"/><path d="M308 198l14-42 14 42z"/><path d="M340 206l11-32 11 32z"/></g><g fill="#fff"><circle cx="120" cy="52" r="13"/><circle cx="142" cy="46" r="17"/><circle cx="166" cy="54" r="12"/></g></svg>
+              <span class="card-tag">Family pick</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Swat Valley</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg class="star-dim"><use href="#icon-star"/></svg></span> 4.7</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Khyber Pakhtunkhwa, Pakistan</p>
+              <p>Emerald rivers, pine forests, Malam Jabba and the calm lakes of Kalam — green, gentle and easy to love.</p>
+              <div class="card-foot"><p class="price">PKR 45,500 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Swat Valley">View trip</button></div>
+            </div>
+          </article>
+
+          <!-- Naran -->
+          <article class="destination-card" data-destination="Naran &amp; Kaghan">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#e0f2fe"/><path d="M0 190 L110 54 L190 142 L278 44 L400 180 L400 240 L0 240Z" fill="#334155"/><path d="M278 44 L310 82 L292 88 L277 70 L262 90 L248 76Z" fill="#fff"/><path d="M110 54 L136 86 L121 91 L109 76 L96 92 L86 82Z" fill="#fff"/><ellipse cx="200" cy="206" rx="150" ry="27" fill="#0284c7"/><ellipse cx="200" cy="200" rx="150" ry="24" fill="#38bdf8"/><path d="M96 202 Q160 192 224 202 M170 214 Q240 205 308 214" stroke="#e0f2fe" stroke-width="4" fill="none" stroke-linecap="round"/><g fill="#14532d"><path d="M34 202l13-38 13 38z"/><path d="M340 202l13-38 13 38z"/><path d="M364 208l10-30 10 30z"/></g></svg>
+              <span class="card-tag">Lake views</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Naran &amp; Kaghan</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg></span> 4.8</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Khyber Pakhtunkhwa, Pakistan</p>
+              <p>Saif-ul-Malook at sunrise, Babusar Top, waterfalls and riverside towns along the Kunhar River.</p>
+              <div class="card-foot"><p class="price">PKR 52,000 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Naran &amp; Kaghan">View trip</button></div>
+            </div>
+          </article>
+
+          <!-- Lahore -->
+          <article class="destination-card" data-destination="Lahore">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#ffedd5"/><circle cx="200" cy="72" r="34" fill="#fb923c"/><path d="M0 240 L0 196 L400 196 L400 240Z" fill="#7c2d12"/><g fill="#9a3412"><rect x="96" y="150" width="208" height="52"/><rect x="52" y="104" width="22" height="98"/><rect x="326" y="104" width="22" height="98"/></g><path d="M200 78 C168 112 156 128 152 152 L248 152 C244 128 232 112 200 78Z" fill="#c2410c"/><path d="M120 118 C104 136 98 144 96 154 L144 154 C142 144 136 136 120 118Z" fill="#c2410c"/><path d="M280 118 C264 136 258 144 256 154 L304 154 C302 144 296 136 280 118Z" fill="#c2410c"/><g fill="#7c2d12"><path d="M52 104 L63 78 L74 104Z"/><path d="M326 104 L337 78 L348 104Z"/><rect x="198" y="58" width="4" height="24"/></g><circle cx="200" cy="54" r="5" fill="#f97316"/><g fill="#ffedd5"><path d="M184 202v-30a16 16 0 0 1 32 0v30z"/><rect x="118" y="168" width="16" height="24" rx="8"/><rect x="266" y="168" width="16" height="24" rx="8"/></g><g fill="#14532d"><circle cx="38" cy="202" r="16"/><circle cx="366" cy="202" r="16"/></g></svg>
+              <span class="card-tag">Heritage</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Lahore</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg></span> 4.9</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Punjab, Pakistan</p>
+              <p>Badshahi Mosque, Lahore Fort, the Walled City food streets and evenings full of colour and flavour.</p>
+              <div class="card-foot"><p class="price">PKR 28,500 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Lahore">View trip</button></div>
+            </div>
+          </article>
+
+          <!-- Karachi -->
+          <article class="destination-card" data-destination="Karachi Coast">
+            <div class="card-art">
+              <svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="#fef3c7"/><circle cx="318" cy="52" r="27" fill="#f97316"/><path d="M0 128 Q100 112 200 126 T400 120 L400 240 L0 240Z" fill="#0891b2"/><path d="M0 156 Q110 140 220 154 T400 150 L400 240 L0 240Z" fill="#155e75"/><path d="M24 176 Q84 166 144 176 M220 190 Q300 180 378 190 M60 210 Q140 200 220 210" stroke="#a5f3fc" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M0 240 L0 216 Q130 198 260 214 T400 210 L400 240Z" fill="#fde68a"/><g><path d="M132 150 L208 150 L192 172 L148 172Z" fill="#7c2d12"/><rect x="166" y="104" width="5" height="48" fill="#78350f"/><path d="M174 106 L174 146 L206 146Z" fill="#fff7ed"/><path d="M163 114 L163 146 L138 146Z" fill="#fdba74"/></g><g><rect x="52" y="92" width="20" height="58" fill="#f8fafc"/><path d="M52 108h20M52 126h20" stroke="#dc2626" stroke-width="8"/><path d="M48 92 L62 72 L76 92Z" fill="#1e293b"/><circle cx="62" cy="86" r="4" fill="#facc15"/></g><path d="M252 66 q8-8 16 0 q8-8 16 0 M286 88 q7-7 14 0 q7-7 14 0" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+              <span class="card-tag">Seaside</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top"><h3>Karachi Coast</h3><span class="rating"><span class="stars"><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg><use href="#icon-star"/></svg><svg class="star-dim"><use href="#icon-star"/></svg></span> 4.6</span></div>
+              <p class="location"><svg aria-hidden="true"><use href="#icon-pin"/></svg> Sindh, Pakistan</p>
+              <p>Clifton beach sunsets, boat rides at Kemari, Frere Hall and the best seafood dinners by the sea.</p>
+              <div class="card-foot"><p class="price">PKR 22,000 <small>/ person</small></p><button class="btn btn-black btn-small" type="button" data-view-trip="Karachi Coast">View trip</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section section-alt" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Tour packages</p>
+          <h2>Simple prices, <span class="accent">complete trips</span></h2>
+          <p>Transport, stays, breakfasts and guiding are included in every package. Pick a pace — we handle the planning.</p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <p class="package-name">Weekend Escape</p>
+            <p class="package-duration"><svg aria-hidden="true"><use href="#icon-clock"/></svg> 3 days · 2 nights</p>
+            <p class="package-price">PKR 34,900 <small>/ person</small></p>
+            <p class="package-desc">A short, refreshing break to Lahore, Swat or the Karachi coast.</p>
+            <ul class="feature-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Comfortable hotel stay</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Daily breakfast included</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Private city transport</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Local guide for sightseeing</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Free date change once</li>
+            </ul>
+            <button class="btn btn-black btn-block" type="button" data-book-package="Weekend Escape">Book this package</button>
+          </article>
+
+          <article class="package-card featured">
+            <span class="featured-badge">Most popular</span>
+            <p class="package-name">Northern Explorer</p>
+            <p class="package-duration"><svg aria-hidden="true"><use href="#icon-clock"/></svg> 7 days · 6 nights</p>
+            <p class="package-price">PKR 89,500 <small>/ person</small></p>
+            <p class="package-desc">Hunza and Naran in one relaxed route, with lake days and fort visits.</p>
+            <ul class="feature-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Scenic hotels with mountain views</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Breakfast and dinner daily</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Coaster / SUV with driver</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Boat ride at Attabad Lake</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Expert northern guide</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> All entry tickets included</li>
+            </ul>
+            <button class="btn btn-orange btn-block" type="button" data-book-package="Northern Explorer">Book this package</button>
+          </article>
+
+          <article class="package-card">
+            <p class="package-name">Grand Pakistan Tour</p>
+            <p class="package-duration"><svg aria-hidden="true"><use href="#icon-clock"/></svg> 14 days · 13 nights</p>
+            <p class="package-price">PKR 185,000 <small>/ person</small></p>
+            <p class="package-desc">The full story — Karachi to Skardu, heritage cities to high valleys.</p>
+            <ul class="feature-list">
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Premium stays throughout</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> All meals on travel days</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Domestic flight assistance</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Private guide in every city</li>
+              <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Flexible, customisable route</li>
+            </ul>
+            <button class="btn btn-black btn-block" type="button" data-book-package="Grand Pakistan Tour">Book this package</button>
+          </article>
+        </div>
+        <p class="packages-note"><svg aria-hidden="true"><use href="#icon-users"/></svg> Travelling with family or a group of 6+? Mention it in the form below and we will send a group price.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-hidden="true">
+          <svg viewBox="0 0 520 420">
+            <rect width="520" height="420" rx="26" fill="#16202e"/>
+            <circle cx="430" cy="76" r="34" fill="#f97316"/><circle cx="430" cy="76" r="52" fill="#f97316" opacity=".2"/>
+            <path d="M0 300 L120 140 L205 240 L300 105 L410 245 L520 155 L520 420 L0 420Z" fill="#334155"/>
+            <path d="M300 105 L338 148 L318 156 L300 138 L282 158 L266 144Z" fill="#f8fafc"/>
+            <path d="M0 340 Q140 310 270 336 T520 330 L520 420 L0 420Z" fill="#0f766e"/>
+            <path d="M54 356 C150 300 210 336 292 272 C356 222 420 250 468 190" fill="none" stroke="#fdba74" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+            <circle cx="54" cy="356" r="8" fill="#f97316" stroke="#fff" stroke-width="3"/>
+            <g transform="translate(468 158)"><path d="M0 34s-16-14-16-25a16 16 0 1 1 32 0C16 20 0 34 0 34z" fill="#f97316"/><circle cy="9" r="6.5" fill="#fff"/></g>
+            <g fill="#052e16"><path d="M96 348l14-40 14 40z"/><path d="M126 356l11-32 11 32z"/><path d="M398 350l13-38 13 38z"/></g>
+            <g fill="#fff7ed"><rect x="206" y="322" width="58" height="34" rx="6"/><path d="M198 324 L235 300 L272 324Z" fill="#c2410c"/><rect x="228" y="334" width="14" height="22" fill="#7c2d12"/></g>
+          </svg>
+          <div class="about-card-float"><strong>Since 2017</strong><small>Planning trips with care</small></div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-dark">About SafarTrips</p>
+          <h2>We plan the journey.<br>You keep the <span class="accent">memories.</span></h2>
+          <p>SafarTrips started with one simple idea: travelling in Pakistan should feel easy, safe and joyful — whether it is your first trip to the mountains or your tenth. We work with trusted local drivers, family-run hotels and guides who grew up in the places they show you.</p>
+          <p>Every route is checked by our own team before it is offered, prices are shared upfront, and a real person stays reachable on call for the whole trip.</p>
+          <ul class="about-list">
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Routes checked in person, every season</li>
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Family-friendly and women-friendly groups</li>
+            <li><svg aria-hidden="true"><use href="#icon-check"/></svg> Support on call, day and night, during your trip</li>
+          </ul>
+          <a class="btn btn-black" href="#contact">Plan my trip <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-grid" id="statsGrid">
+          <div class="stat"><strong><span class="counter" data-target="40">0</span>+</strong><small>Destinations covered</small></div>
+          <div class="stat"><strong><span class="counter" data-target="12500">0</span>+</strong><small>Happy travellers</small></div>
+          <div class="stat"><strong><span class="counter" data-target="9">0</span></strong><small>Years of experience</small></div>
+          <div class="stat"><strong><span class="counter" data-target="4.9" data-decimals="1">0</span>/5</strong><small>Average traveller rating</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark">Gallery</p>
+          <h2>Moments from <span class="accent">the road</span></h2>
+          <p>A few favourite scenes from recent journeys. Select any scene to see it larger.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-caption="Attabad Lake, Hunza — turquoise water between towering cliffs.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#bae6fd"/><path d="M0 190 L90 60 L170 150 L260 45 L400 175 L400 280 L0 280Z" fill="#475569"/><path d="M260 45 L290 80 L272 86 L259 68 L244 88 L232 74Z" fill="#fff"/><path d="M0 210 Q120 188 240 206 T400 202 L400 280 L0 280Z" fill="#0891b2"/><path d="M40 232 Q110 222 180 232 M230 248 Q310 238 376 248" stroke="#cffafe" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+            <span class="gallery-overlay"><strong>Attabad Lake</strong><small>Hunza Valley</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-caption="Deosai Plains, Skardu — wildflowers under a huge sky.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#dbeafe"/><circle cx="70" cy="52" r="24" fill="#facc15"/><path d="M0 150 L110 70 L210 140 L310 62 L400 140 L400 280 L0 280Z" fill="#64748b"/><path d="M0 190 Q130 158 260 184 T400 180 L400 280 L0 280Z" fill="#65a30d"/><g><circle cx="70" cy="226" r="6" fill="#f472b6"/><circle cx="130" cy="244" r="6" fill="#facc15"/><circle cx="210" cy="228" r="6" fill="#fff"/><circle cx="300" cy="246" r="6" fill="#f472b6"/><circle cx="350" cy="222" r="6" fill="#fb923c"/></g></svg>
+            <span class="gallery-overlay"><strong>Deosai Plains</strong><small>Skardu</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-caption="Fairy Meadows — green meadows facing Nanga Parbat.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#e0f2fe"/><path d="M40 200 L200 30 L360 200Z" fill="#334155"/><path d="M200 30 L246 82 L222 92 L200 66 L176 94 L154 80Z" fill="#fff"/><path d="M0 216 Q130 188 260 210 T400 206 L400 280 L0 280Z" fill="#16a34a"/><g fill="#14532d"><path d="M52 230l13-38 13 38z"/><path d="M322 232l13-38 13 38z"/></g><g fill="#fff7ed"><rect x="176" y="222" width="48" height="28" rx="4"/><path d="M168 224 L200 204 L232 224Z" fill="#9a3412"/></g></svg>
+            <span class="gallery-overlay"><strong>Fairy Meadows</strong><small>Diamer</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-caption="The Walled City, Lahore — heritage, food and colour.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#ffedd5"/><circle cx="200" cy="84" r="36" fill="#fb923c"/><g fill="#9a3412"><rect x="80" y="176" width="240" height="64"/><rect x="44" y="122" width="24" height="118"/><rect x="332" y="122" width="24" height="118"/></g><path d="M200 92 C164 130 150 150 146 180 L254 180 C250 150 236 130 200 92Z" fill="#c2410c"/><g fill="#7c2d12"><path d="M44 122 L56 92 L68 122Z"/><path d="M332 122 L344 92 L356 122Z"/></g><path d="M180 240v-34a20 20 0 0 1 40 0v34z" fill="#ffedd5"/><path d="M0 280 L0 240 L400 240 L400 280Z" fill="#7c2d12"/></svg>
+            <span class="gallery-overlay"><strong>Walled City</strong><small>Lahore</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-caption="Clifton Beach, Karachi — golden evenings by the Arabian Sea.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#fef3c7"/><circle cx="200" cy="104" r="38" fill="#f97316"/><path d="M0 150 Q110 134 220 148 T400 144 L400 280 L0 280Z" fill="#0e7490"/><path d="M150 168 Q200 160 250 168 M60 196 Q140 186 220 196 M230 222 Q310 212 380 222" stroke="#a5f3fc" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M0 280 L0 248 Q140 230 280 244 T400 242 L400 280Z" fill="#fde68a"/><path d="M86 74 q8-8 16 0 q8-8 16 0 M282 62 q8-8 16 0 q8-8 16 0" stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+            <span class="gallery-overlay"><strong>Clifton Beach</strong><small>Karachi</small></span>
+          </button>
+
+          <button class="gallery-item" type="button" data-caption="Malam Jabba, Swat — pine slopes and chairlift views.">
+            <svg viewBox="0 0 400 280" aria-hidden="true"><rect width="400" height="280" fill="#dcfce7"/><path d="M0 220 L140 84 L260 190 L340 110 L400 176 L400 280 L0 280Z" fill="#15803d"/><path d="M0 244 Q140 216 280 238 T400 234 L400 280 L0 280Z" fill="#14532d"/><path d="M30 60 L370 150" stroke="#334155" stroke-width="3"/><g stroke="#334155" stroke-width="3"><path d="M120 84v24M240 116v24"/></g><g fill="#f97316"><rect x="104" y="108" width="32" height="24" rx="5"/><rect x="224" y="140" width="32" height="24" rx="5"/></g><g fill="#052e16"><path d="M56 238l13-40 13 40z"/><path d="M322 242l13-40 13 40z"/></g></svg>
+            <span class="gallery-overlay"><strong>Malam Jabba</strong><small>Swat Valley</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-dark">Contact us</p>
+          <h2>Tell us where<br>you want to <span class="accent">go next</span></h2>
+          <p>Share a few details and our team will reply within one working day with dates, a clear price and a simple plan. No pressure, no obligation.</p>
+          <ul class="contact-info">
+            <li>
+              <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+              <span><strong>Email</strong><small>hello@safartrips.example</small></span>
+            </li>
+            <li>
+              <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+              <span><strong>Phone / WhatsApp</strong><small>+92 300 123 4567</small></span>
+            </li>
+            <li>
+              <span class="info-icon"><svg aria-hidden="true"><use href="#icon-pin"/></svg></span>
+              <span><strong>Office</strong><small>Main Boulevard, Gulberg, Lahore</small></span>
+            </li>
+            <li>
+              <span class="info-icon"><svg aria-hidden="true"><use href="#icon-clock"/></svg></span>
+              <span><strong>Hours</strong><small>Mon–Sat, 9am to 8pm PKT</small></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Request a trip plan</h3>
+          <p class="form-note">Fields marked * are required.</p>
+          <div class="form-summary" id="formSummary" role="alert" hidden></div>
+          <div class="form-success" id="formSuccess" role="status" hidden></div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contactName">Full name *</label>
+              <input type="text" id="contactName" name="name" placeholder="e.g. Ahmed Khan" autocomplete="name">
+              <small class="field-error" id="error-name"></small>
+            </div>
+            <div class="form-field">
+              <label for="contactEmail">Email address *</label>
+              <input type="email" id="contactEmail" name="email" placeholder="you@example.com" autocomplete="email">
+              <small class="field-error" id="error-email"></small>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="tripSelect">Destination or package *</label>
+            <select id="tripSelect" name="trip">
+              <option value="">Choose a destination or package</option>
+              <optgroup label="Destinations">
+                <option>Hunza Valley</option>
+                <option>Skardu</option>
+                <option>Swat Valley</option>
+                <option>Naran &amp; Kaghan</option>
+                <option>Lahore</option>
+                <option>Karachi Coast</option>
+              </optgroup>
+              <optgroup label="Packages">
+                <option>Weekend Escape</option>
+                <option>Northern Explorer</option>
+                <option>Grand Pakistan Tour</option>
+              </optgroup>
+            </select>
+            <small class="field-error" id="error-trip"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contactDate">Preferred date *</label>
+              <input type="date" id="contactDate" name="date">
+              <small class="field-error" id="error-date"></small>
+            </div>
+            <div class="form-field">
+              <label for="contactTravellers">Travellers *</label>
+              <input type="number" id="contactTravellers" name="travellers" min="1" max="30" value="2">
+              <small class="field-error" id="error-travellers"></small>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contactMessage">Your message *</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your trip — who is travelling, what you would love to see, any special requests..."></textarea>
+            <small class="field-error" id="error-message"></small>
+          </div>
+
+          <button class="btn btn-orange btn-block btn-large" type="submit">Send my request</button>
+          <p class="form-privacy">We only use your details to reply about this trip.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="SafarTrips home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#f97316"/><path d="M6 22 L14 10 L19 17 L22 13 L27 22 Z" fill="#16202e"/><circle cx="23" cy="9" r="2.4" fill="#fff7ed"/></svg></span>
+          <span>Safar<em>Trips</em></span>
+        </a>
+        <p>Guided journeys across Pakistan — mountains, heritage cities and the coast, planned with care since 2017.</p>
+        <div class="social-links">
+          <a href="#" data-social="Facebook" aria-label="SafarTrips on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.2 0-4 1.8-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z" fill="currentColor"/></svg></a>
+          <a href="#" data-social="Instagram" aria-label="SafarTrips on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.4" fill="currentColor"/></svg></a>
+          <a href="#" data-social="X" aria-label="SafarTrips on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l7.2 9.3L4.4 20h2.5l5.2-5.2L16.8 20H20l-7.5-9.7L19.3 4h-2.5l-4.7 4.7L8.2 4H4z" fill="currentColor"/></svg></a>
+          <a href="#" data-social="YouTube" aria-label="SafarTrips on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick links</h3>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Popular trips</h3>
+        <button type="button" class="footer-trip" data-view-trip="Hunza Valley">Hunza Valley</button>
+        <button type="button" class="footer-trip" data-view-trip="Skardu">Skardu</button>
+        <button type="button" class="footer-trip" data-view-trip="Swat Valley">Swat Valley</button>
+        <button type="button" class="footer-trip" data-view-trip="Lahore">Lahore</button>
+        <button type="button" class="footer-trip" data-view-trip="Karachi Coast">Karachi Coast</button>
+      </div>
+
+      <div class="footer-col">
+        <h3>Get in touch</h3>
+        <p>Main Boulevard, Gulberg,<br>Lahore, Pakistan</p>
+        <p>hello@safartrips.example<br>+92 300 123 4567</p>
+        <p>Mon–Sat, 9am to 8pm PKT</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> SafarTrips. All rights reserved.</p>
+      <p>Made with care for travellers in Pakistan.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- LOGIN / REGISTER MODAL -->
+  <div class="modal-backdrop" id="authModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" type="button" data-auth-close aria-label="Close">&times;</button>
+      <div class="auth-tabs" role="tablist" aria-label="Account">
+        <button type="button" role="tab" id="tabLogin" data-auth-tab="login" aria-selected="true">Login</button>
+        <button type="button" role="tab" id="tabRegister" data-auth-tab="register" aria-selected="false">Register</button>
+      </div>
+      <h2 id="authTitle">Welcome back</h2>
+      <p class="modal-text" id="authText">Log in to see your saved trips and bookings.</p>
+      <form id="authForm" novalidate>
+        <div class="form-field" id="authNameField" hidden>
+          <label for="authName">Full name</label>
+          <input type="text" id="authName" placeholder="Your name" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="authEmail">Email address</label>
+          <input type="email" id="authEmail" placeholder="you@example.com" autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label for="authPassword">Password</label>
+          <input type="password" id="authPassword" placeholder="At least 6 characters" autocomplete="current-password">
+        </div>
+        <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
+        <button class="btn btn-black btn-block btn-large" type="submit" id="authSubmit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX -->
+  <div class="modal-backdrop" id="galleryModal" hidden>
+    <div class="modal modal-gallery" role="dialog" aria-modal="true" aria-labelledby="galleryCaption">
+      <button class="modal-close" type="button" data-gallery-close aria-label="Close">&times;</button>
+      <div class="gallery-modal-art" id="galleryModalArt"></div>
+      <p class="gallery-caption" id="galleryCaption"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
